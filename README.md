@@ -50,7 +50,7 @@ This project incorporates the responsible AI tenets outlined in modern environme
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/Environmental-Air-Quality-ANN.git
+git clone https://github.com/Efxn-spec/Environmental-Air-Quality-ANN.git
 cd Environmental-Air-Quality-ANN
 pip install -r requirements.txt
 ```

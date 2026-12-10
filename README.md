@@ -93,8 +93,8 @@ history = model.fit(
 
 ## 👥 Authors
 
-- **Ahmad Irfan Johan Bin Mazlan** (A24AI0008) - [LinkedIn](https://www.linkedin.com/in/ahmad-irfan-johan-bin-mazlan-5b583a377) | [Email](mailto:irfanjohan990@gmail.com)
-- Amil Hakim Bin Anuar (A24AI0014)
-- Nurul Asyiqin Binti Shukor (A24AI0080)
+- **Ahmad Irfan Johan Bin Mazlan** - [LinkedIn](https://www.linkedin.com/in/ahmad-irfan-johan-bin-mazlan-5b583a377) | [Email](mailto:irfanjohan990@gmail.com)
+- Amil Hakim Bin Anuar
+- Nurul Asyiqin Binti Shukor
 - **Institution**: Faculty of Artificial Intelligence (FAI), Universiti Teknologi Malaysia (UTM)
 - **Course**: SAIA 2113 Machine Learning
